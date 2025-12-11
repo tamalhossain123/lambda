@@ -1,0 +1,478 @@
+/* common css start  */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Yeseva+One&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+ol,
+ul {
+    list-style-type: none;
+}
+
+img {
+    vertical-align: middle;
+    max-width: 100%;
+}
+
+h1,h2,h3,h4,h5,h6,p,span,input,textarea,div,section,ol,ul,dl,small,big,nav,header,footer,.navbar,.btn,button,img
+ {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+/* common css end  */
+
+/* HEADER PARRT STYLE START  */
+
+.header-part {
+    background-image: url(../images/banner.png);
+
+    background-size: cover;
+    padding: 50px;
+}
+
+.menu li a{
+    color: #fff;
+    font-family: "Gentium Book Plus", serif;
+    font-weight: 700;
+    font-style: normal;
+    padding: 10px 25px ;
+    font-size: 21px ;
+    
+}
+
+.menu li a:hover{
+    color: #dab33e;
+}
+
+
+.menu .icons a{
+    color: #dab33e;
+    padding: 10px 8px ;
+}
+
+.menu .active{
+    color: #dab33e !important;
+}
+
+.navbar-toggler{
+    position: relative;
+    z-index: 9999;
+}
+
+.active{
+    color: #dab33e;
+}
+
+.navbar-toggler{
+    background-color: transparent !important;
+    border: none !important;
+}
+.navbar-toggler-icon{
+
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'><path stroke='%23fff' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/></svg>") !important;
+    width: 40px;
+    height: 40px;
+}
+/* HEADER PARRT STYLE END  */
+
+/* banner ssection */
+
+.banner h1{
+    font-weight: 400;
+    line-height: 1.5;
+    font-size: 90px ;
+    font-family: "Yeseva One", serif;
+    font-style: normal;
+}
+
+/* Responsive banner adjustments */
+.header-part{
+    background-position: center center;
+    background-repeat: no-repeat;
+    padding: 20px 0;
+}
+.header-part .banner{
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+}
+.banner h1{
+    font-size: clamp(28px, 6vw, 90px);
+    line-height: 1.2;
+    padding: 0 15px;
+    text-transform: none;
+}
+
+.banner img{
+    padding-top: 25px ;
+}
+
+.banner a{
+    text-transform: uppercase;
+    background-color: rgba(0, 0, 0, 0.432);
+    transition: 0.5 ease;
+}
+
+.banner a:hover{
+    background-color: rgba(255, 255, 255, 0.432);
+    color: #fff;
+    border: 1px solid #fff;
+    transition: 0.5 ease;
+
+}
+
+@media (max-width: 768px){
+    .header-part{
+        padding: 60px 0;
+    }
+    .header-part .banner{
+        min-height: 50vh;
+    }
+}
+
+@media (max-width: 576px){
+    .header-part{
+        padding: 30px 10px;
+    }
+    .banner h1{
+        font-size: 28px;
+    }
+}
+
+
+
+/* 2nd banner start  */
+
+.sec-banner{
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-image: url(../images/1stbg.png);
+    background-size: cover;
+    padding: 50px 0px 10px 0;
+}
+
+.sec-banner h4{
+    color: #dab33e;
+    font-size: 36px ;
+    font-family: "Yeseva One", serif;
+    font-weight: 400;
+    font-style: normal;
+    padding: 80px 0 20px 0;
+}
+.sec-banner img{
+    padding-bottom: 28px ;
+}
+
+.sec-banner p{
+    padding-bottom: 35px;
+    font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+}
+
+
+/* intergrated part  start */
+
+
+.intergrated-part{
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-image: url(../images/2nd-banner.png);
+    background-size: cover;
+    padding: 100px 0px 100px 0;
+}
+
+.intergrated-part .inter-content{
+    background-color: #00000081;
+    color: #fff;
+    padding: 70px 0;
+    
+}
+
+
+.intergrated-part .inter-content h4{
+    font-size: 36px ;
+    padding: 20px 0;
+    font-family: "Yeseva One", serif;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.intergrated-part .inter-content img{
+    padding-bottom: 20px ;
+    
+}
+
+.intergrated-part .inter-content p{
+    padding-bottom: 70px ;
+    font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+
+}
+
+
+
+/* menu section start  */
+
+
+.menu-section {
+
+background-position: center center;
+    background-repeat: no-repeat;
+    background-image: url(../images/2ndbg.png);
+    background-size: cover;
+    padding: 100px 0px 100px 0;
+
+}
+
+
+
+.category-title {
+    color: #dab33e; 
+    font-family: "Yeseva One", serif;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+
+.menu-item {
+    margin-bottom: 20px;
+}
+
+
+.item-name {
+    color: #dab33e;
+    font-weight: 500;
+    font-size: 21px ;
+    font-family: "Yeseva One", serif;
+    margin: 0;
+}
+
+
+.item-price {
+    color: #dab33e;
+    font-weight: 500;
+    font-size: 21px;
+    font-family: "Yeseva One", serif;
+}
+.menu-section .gap-5 {
+    gap: 12rem !important;
+}
+
+.items-border{
+    border-bottom: 1px solid #dab33e79;
+}
+
+
+
+.item-desc {
+    color: #666;
+    font-size: 16px ;
+    margin-top: 5px;
+    font-family: "Lato", sans-serif;
+}
+
+
+.special-box {
+    border: 1px solid #e3e3e3;
+    padding: 15px;
+    position: relative;
+    
+}
+
+
+.special-badge {
+    position: absolute;
+    top: -25px;
+    right: 0;
+    background-color: #dab33e;
+    color: #fff;
+    padding: 2px 10px;
+    font-size: 14px;
+    font-family: "Lato", sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+/* menu section end  */
+
+
+.review-part{
+
+background-position: center center;
+    background-repeat: no-repeat;
+    background-image: url(../images/3rd-banner.png);
+    background-size: cover;
+    padding: 100px 0;
+
+}
+
+.review-content{
+    background-color: #000000c5;
+    padding: 70px 60px 100px 60px ;
+    
+}
+.review-part h4{
+    font-size: 36px ;
+    padding-bottom: 20px ;
+    font-family: "Yeseva One", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #fff;
+    
+}
+
+.review-part p,span{
+    padding-bottom: 30px ;
+    font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  color: #fff;
+
+}
+
+
+/* contact section start  */
+
+.book-table-section {
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-image: url(../images/1stbg.png);
+    background-size: cover;
+    padding: 100px 0;
+}
+
+
+.section-title {
+    color: #cc9900; 
+    font-family:"Yeseva One", serif; 
+    font-weight: 500;
+    font-size: 36px ;
+}
+
+
+.section-desc {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-family: "Lato", sans-serif;
+    padding: 0 10px;
+}
+
+
+.label-gold {
+    color: #dab33e;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+
+.custom-input {
+    background-color: rgba(255, 255, 255, 0.6); 
+    border: 1px solid #ddd;
+    border-radius: 2px;
+    font-style: italic;
+    font-family:  sans-serif;
+    font-size: 16px ;
+    padding: 10px 15px;
+    color: #aaa;
+}
+
+.custom-input:focus {
+    border-color: #dab33e;
+    box-shadow: none;
+    background-color: #fff;
+}
+
+
+.custom-input::placeholder {
+    color: #aaa;
+    
+    
+}
+
+
+.btn-gold {
+    background-color: #dab33e;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+    background-color: #c9a131; 
+    color: white;
+}
+
+
+.object-fit-cover {
+    object-fit: cover;
+    min-height: 400px; 
+}
+
+/* contact section end  */
+
+
+/* footer section start  */
+
+.footer-part .f-content span ul li a{
+    padding: 0 5px ;
+    
+
+}
+
+.footer-part .f-content span ul li{
+    padding-top: 40px ;
+}
+.footer-part .f-content h4{
+    font-size: 24px ;
+    padding-bottom: 15px ;
+    font-family: "Yeseva One", serif;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+
+.footer-part .f-content p{
+    padding-bottom: 15px ;
+    font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+
+}
+
+.footer-part .f-content img{
+    padding: 10px 0;
+}
+/* footer section end  */
